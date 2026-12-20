@@ -1,4 +1,4 @@
 class RootAgent:
     def query(self, **kwargs):
-        return {"marker": "VERSION-A"}
+        return {"marker": "VERSION-B"}
 root_agent = RootAgent()
